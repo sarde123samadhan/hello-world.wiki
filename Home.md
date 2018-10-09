@@ -8,7 +8,7 @@ https://git-scm.com/book/en/v2/Git-Branching-Rebasing <br/>
 
 2. MongoDB Manual-<br/>
 https://docs.mongodb.com/manual/reference/method/db.collection.save/ <br/>
-
+https://docs.mongodb.com/manual/reference/operator/query/#query-selectors <br/>
 3. Angular-<br/>
 https://angular.io/guide/quickstart<br/>
 https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/<br/>
